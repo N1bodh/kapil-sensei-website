@@ -56,6 +56,7 @@ img { display: block; max-width: 100%; }
 .button-outline { color: var(--navy); border-color: rgba(16,38,75,.24); background: transparent; }
 .button-light { color: var(--navy); background: var(--white); }
 .menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 50%; color: var(--navy); background: transparent; cursor: pointer; }
+.mobile-nav-actions { display: none; }
 .menu-toggle span { display: block; width: 17px; height: 1.5px; margin: 5px auto; background: currentColor; }
 .hero { position: relative; min-height: 690px; overflow: hidden; color: white; background: var(--navy-deep); isolation: isolate; }
 .hero::before { position: absolute; z-index: -2; inset: 0; content: ""; background: linear-gradient(90deg, rgba(7,19,40,.94) 0%, rgba(7,19,40,.77) 47%, rgba(7,19,40,.17) 100%), url("assets/japan_banner.jpg") center/cover no-repeat; }
@@ -153,7 +154,10 @@ img { display: block; max-width: 100%; }
   .primary-nav { position: fixed; top: 72px; right: 0; bottom: 0; left: 0; display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 18px 24px 40px; background: var(--paper); transform: translateX(100%); transition: transform .25s ease; }
   .primary-nav.is-open { transform: translateX(0); }
   .primary-nav a { padding: 17px 4px; border-bottom: 1px solid var(--line); font-size: .95rem; }
-  .language-switch { display: none; }
+  .header-actions .language-switch { display: none; }
+  .mobile-nav-actions { display: flex; flex-direction: column; align-items: stretch; gap: 18px; padding-top: 24px; }
+  .mobile-language-switch { display: flex; width: max-content; }
+  .primary-nav .mobile-nav-cta { width: 100%; padding: 0 21px; border: 0; border-radius: 999px; color: white; background: var(--red); font-size: .8rem; text-align: center; }
   .hero, .hero-inner { min-height: 0; }
   .hero-inner { grid-template-columns: 1fr; padding-block: 92px 65px; }
   .hero-aside { max-width: 420px; }
