@@ -20,14 +20,14 @@
   <script src="homepage.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main" data-i18n="skipLink">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="Kapil Sensei Japanese Academy home">
         <img src="assets/logo.png" alt="" width="48" height="48">
         <span class="brand-copy">
           <span class="brand-name">KAPIL SENSEI</span>
-          <span class="brand-sub">日本語アカデミー · JAPANESE ACADEMY</span>
+          <span class="brand-sub" data-i18n="brandSub">日本語アカデミー · JAPANESE ACADEMY</span>
         </span>
       </a>
       <nav class="primary-nav" id="primary-navigation" aria-label="Main navigation">
@@ -51,7 +51,7 @@
           <button type="button" data-language="ne" aria-pressed="false">ने</button>
           <button type="button" data-language="ja" aria-pressed="false">JP</button>
         </div>
-        <a class="button button-primary" href="https://www.youtube.com/@KapilSensei" target="_blank" rel="noopener noreferrer">Start learning <span aria-hidden="true">↗</span></a>
+        <a class="button button-primary" href="https://www.youtube.com/@KapilSensei" target="_blank" rel="noopener noreferrer"><span data-i18n="headerCta">Start learning</span> <span aria-hidden="true">↗</span></a>
         <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">
           <span></span><span></span>
         </button>
@@ -72,16 +72,16 @@
           </div>
           <div class="hero-note">
             <span class="hero-note-mark" aria-hidden="true">学</span>
-            <span>学ぶ · 理解する · 使う<br>Learn · Understand · Use</span>
+            <span>学ぶ · 理解する · 使う<br><span data-i18n="heroNote">Learn · Understand · Use</span></span>
           </div>
         </div>
         <aside class="hero-aside" aria-label="A simple learning journey">
-          <span class="hero-aside-label">Your learning journey</span>
-          <h2>Small steps. Real progress.</h2>
-          <div class="path-mini"><b>01</b><span>Build your foundations</span></div>
-          <div class="path-mini"><b>02</b><span>Practise with purpose</span></div>
-          <div class="path-mini"><b>03</b><span>Use Japanese with confidence</span></div>
-          <p class="hero-aside-foot">A thoughtful path for learners at every stage.</p>
+          <span class="hero-aside-label" data-i18n="journeyLabel">Your learning journey</span>
+          <h2 data-i18n="journeyTitle">Small steps. Real progress.</h2>
+          <div class="path-mini"><b>01</b><span data-i18n="journeyStepOne">Build your foundations</span></div>
+          <div class="path-mini"><b>02</b><span data-i18n="journeyStepTwo">Practise with purpose</span></div>
+          <div class="path-mini"><b>03</b><span data-i18n="journeyStepThree">Use Japanese with confidence</span></div>
+          <p class="hero-aside-foot" data-i18n="journeyFoot">A thoughtful path for learners at every stage.</p>
         </aside>
       </div>
     </section>
@@ -127,7 +127,7 @@
       <div class="container experience-grid">
         <div class="experience-image reveal">
           <img src="assets/classroom_study.jpg" alt="Japanese language learning environment" loading="lazy">
-          <span class="image-caption">Language becomes real when you use it.</span>
+          <span class="image-caption" data-i18n="imageCaption">Language becomes real when you use it.</span>
         </div>
         <div class="reveal">
           <div class="section-heading">
@@ -155,10 +155,10 @@
             <p><small data-i18n="sswNote">Learning support, not immigration or employment guarantees.</small></p>
           </div>
           <div class="sector-grid" aria-label="SSW learning sectors">
-            <div class="sector"><b>介護 · Kaigo</b><span>Caregiving</span></div>
-            <div class="sector"><b>農業 · Nōgyō</b><span>Agriculture</span></div>
-            <div class="sector"><b>外食 · Gaishoku</b><span>Food service</span></div>
-            <div class="sector"><b>宿泊 · Shukuhaku</b><span>Accommodation &amp; hospitality</span></div>
+            <div class="sector"><b>介護 · Kaigo</b><span data-i18n="sectorCare">Caregiving</span></div>
+            <div class="sector"><b>農業 · Nōgyō</b><span data-i18n="sectorAgriculture">Agriculture</span></div>
+            <div class="sector"><b>外食 · Gaishoku</b><span data-i18n="sectorFood">Food service</span></div>
+            <div class="sector"><b>宿泊 · Shukuhaku</b><span data-i18n="sectorHospitality">Accommodation &amp; hospitality</span></div>
           </div>
         </div>
       </div>
@@ -172,22 +172,22 @@
         </div>
         <div class="resource-grid">
           <article class="resource-card reveal">
-            <span class="resource-tag">Watch · 見る</span>
+            <span class="resource-tag" data-i18n="resourceTagOne">Watch · 見る</span>
             <h3 data-i18n="resourceOne">Video lessons</h3>
             <p data-i18n="resourceOneDesc">Learn through faceless, visual-first lessons and guided explanations.</p>
-            <a href="https://www.youtube.com/@KapilSensei" target="_blank" rel="noopener noreferrer">Explore video lessons ↗</a>
+            <a href="https://www.youtube.com/@KapilSensei" target="_blank" rel="noopener noreferrer" data-i18n="resourceLinkOne">Explore video lessons ↗</a>
           </article>
           <article class="resource-card reveal">
-            <span class="resource-tag">Practise · 練習</span>
+            <span class="resource-tag" data-i18n="resourceTagTwo">Practise · 練習</span>
             <h3 data-i18n="resourceTwo">Practice and review</h3>
             <p data-i18n="resourceTwoDesc">Strengthen vocabulary, grammar and comprehension as you progress.</p>
-            <a href="legacy-learning-portal.html#practice-lab">Open practice tools ↗</a>
+            <a href="legacy-learning-portal.html#practice-lab" data-i18n="resourceLinkTwo">Open practice tools ↗</a>
           </article>
           <article class="resource-card reveal">
-            <span class="resource-tag">Connect · つながる</span>
+            <span class="resource-tag" data-i18n="resourceTagThree">Connect · つながる</span>
             <h3 data-i18n="resourceThree">Study with the community</h3>
             <p data-i18n="resourceThreeDesc">Follow new lessons and learning updates from Kapil Sensei.</p>
-            <a href="https://www.youtube.com/@KapilSensei?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Follow Kapil Sensei ↗</a>
+            <a href="https://www.youtube.com/@KapilSensei?sub_confirmation=1" target="_blank" rel="noopener noreferrer" data-i18n="resourceLinkThree">Follow Kapil Sensei ↗</a>
           </article>
         </div>
       </div>
@@ -221,11 +221,11 @@
     <div class="container footer-inner">
       <div>© <span id="current-year">2026</span> Kapil Sensei Japanese Academy. <span data-i18n="footerTag">Learn Japanese that you can use.</span></div>
       <div class="footer-links">
-        <a href="privacy-policy/">Privacy</a>
-        <a href="terms-and-conditions/">Terms</a>
-        <a href="disclaimer/">Disclaimer</a>
-        <a href="cookie-policy/">Cookies</a>
-        <a href="legacy-learning-portal.html">Existing learning portal</a>
+        <a href="privacy-policy/" data-i18n="footerPrivacy">Privacy</a>
+        <a href="terms-and-conditions/" data-i18n="footerTerms">Terms</a>
+        <a href="disclaimer/" data-i18n="footerDisclaimer">Disclaimer</a>
+        <a href="cookie-policy/" data-i18n="footerCookies">Cookies</a>
+        <a href="legacy-learning-portal.html" data-i18n="footerPortal">Existing learning portal</a>
       </div>
     </div>
   </footer>
