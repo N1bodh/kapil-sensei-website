@@ -5,11 +5,13 @@
   const closeMenu = () => {
     nav?.classList.remove("is-open");
     menuButton?.setAttribute("aria-expanded", "false");
+    menuButton?.setAttribute("aria-label", "Open navigation menu");
     document.body.classList.remove("menu-open");
   };
   menuButton?.addEventListener("click", () => {
     const open = nav?.classList.toggle("is-open") ?? false;
     menuButton.setAttribute("aria-expanded", String(open));
+    menuButton.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
     document.body.classList.toggle("menu-open", open);
   });
   nav?.querySelectorAll("a").forEach(link => link.addEventListener("click", closeMenu));
