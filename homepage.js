@@ -46,7 +46,7 @@
       aboutText: "Kapil Sensei is focused on helping learners understand Japanese clearly and use it with growing confidence. The academy's approach is built around useful explanations, consistent practice and language that connects with real life.",
       contactEyebrow: "Take your first step", contactTitle: "Ready to begin your Japanese journey?",
       contactText: "Explore the learning pathways, follow the lessons, and get in touch if you would like to learn more about the academy.",
-      contactButton: "Contact the academy", footerTag: "Learn Japanese that you can use."
+      contactButton: "Contact the academy", footerTag: "Learn Japanese that you can use.",
       skipLink: "Skip to content",
       brandSub: "日本語アカデミー · JAPANESE ACADEMY",
       headerCta: "Start learning",
@@ -100,7 +100,7 @@
       aboutText: "Kapil Sensei ले विद्यार्थीलाई जापानी भाषा स्पष्ट रूपमा बुझ्न र आत्मविश्वासका साथ प्रयोग गर्न सहयोग गर्ने लक्ष्य राख्नुहुन्छ। शिक्षण शैली उपयोगी व्याख्या, नियमित अभ्यास र वास्तविक जीवनसँग जोडिएको भाषामा आधारित छ।",
       contactEyebrow: "पहिलो कदम चाल्नुहोस्", contactTitle: "जापानी भाषाको यात्रा सुरु गर्न तयार हुनुहुन्छ?",
       contactText: "सिकाइका मार्गहरू हेर्नुहोस्, पाठहरू पछ्याउनुहोस् र एकेडेमीबारे थप जान्न सम्पर्क गर्नुहोस्।",
-      contactButton: "एकेडेमीलाई सम्पर्क गर्नुहोस्", footerTag: "प्रयोग गर्न सकिने जापानी भाषा सिक्नुहोस्।"
+      contactButton: "एकेडेमीलाई सम्पर्क गर्नुहोस्", footerTag: "प्रयोग गर्न सकिने जापानी भाषा सिक्नुहोस्।",
       skipLink: "मुख्य सामग्रीमा जानुहोस्",
       brandSub: "जापानी भाषा एकेडेमी",
       headerCta: "सिक्न सुरु गर्नुहोस्",
@@ -154,7 +154,7 @@
       aboutText: "Kapil Senseiは、学習者が日本語を明確に理解し、自信を持って使えるようになることを目指しています。わかりやすい説明、継続的な練習、実生活につながる日本語を大切にしています。",
       contactEyebrow: "最初の一歩", contactTitle: "日本語学習を始める準備はできていますか。",
       contactText: "学習の道を探し、レッスンを見て、学院について知りたいことがあればお問い合わせください。",
-      contactButton: "学院に問い合わせる", footerTag: "実際に使える日本語を学びましょう。"
+      contactButton: "学院に問い合わせる", footerTag: "実際に使える日本語を学びましょう。",
       skipLink: "本文へ移動",
       brandSub: "日本語アカデミー",
       headerCta: "学習を始める",
